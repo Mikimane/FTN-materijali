@@ -4,4 +4,4 @@ Ovaj repozitorijum sadrži sve materijale i radove sa Fakulteta tehničkih nauka
 
 ## Predmeti
 
-- **Arhitektura računara** – vežbe, zadaci i materijali (`Arhitektura_racunara/`)
+- **Arhitektura računara** – vežbe, zadaci i materijali (`Arhitektura_racunara`)
